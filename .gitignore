@@ -1,0 +1,122 @@
+# ---------------------------------------------------------------------------
+#  Compiled artifacts
+# ---------------------------------------------------------------------------
+
+# Prerequisites / dependency files
+*.d
+
+# Object files
+*.slo
+*.lo
+*.o
+*.obj
+
+# Precompiled headers
+*.gch
+*.pch
+
+# Static libraries
+*.lai
+*.la
+*.a
+*.lib
+
+# Dynamic libraries
+*.so
+*.dylib
+*.dll
+
+# Executables
+*.exe
+*.out
+*.app
+
+# MSVC / MSBuild intermediates, symbols and logs
+*.pdb
+*.ilk
+*.idb
+*.exp
+*.tlog
+*.lastbuildstate
+
+# macOS debug symbol bundles
+*.dSYM/
+
+# Fortran module files
+*.mod
+*.smod
+
+# ---------------------------------------------------------------------------
+#  CMake
+# ---------------------------------------------------------------------------
+
+# Build trees. /build/ is what the README uses; the CI matrix also configures
+# build-off, build-on and build-cmp, and IDEs commonly use cmake-build-*.
+/build/
+/build-*/
+/cmake-build-*/
+/out/
+
+# Files CMake writes next to the project when somebody configures in-tree
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+CTestTestfile.cmake
+CPackConfig.cmake
+CPackSourceConfig.cmake
+DartConfiguration.tcl
+install_manifest.txt
+Testing/
+compile_commands.json
+*.ninja
+.ninja_deps
+.ninja_log
+
+# Personal presets. CMakePresets.json itself is meant to be committed; only the
+# user-local variant is ignored, which is the convention CMake documents.
+/CMakeUserPresets.json
+
+# ---------------------------------------------------------------------------
+#  Editors and IDEs
+# ---------------------------------------------------------------------------
+.vs/
+.vscode/
+.idea/
+.clangd/
+.cache/
+Vanguard/
+Out/
+Generated_Files/
+_ReSharper*/
+*.suo
+*.user
+*.userosscache
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+
+# ---------------------------------------------------------------------------
+#  macOS and Linux
+# ---------------------------------------------------------------------------
+.DS_Store
+._*
+.AppleDouble
+.LSOverride
+*~
+/core
+/core.[0-9]*
+
+# ---------------------------------------------------------------------------
+#  Tooling scratch
+#  Everything under .reasonix/ is local agent state and stays out of the
+#  repository: the per-task runtime state, and any notes or runbooks written
+#  for an agent working in this tree.
+# ---------------------------------------------------------------------------
+.reasonix/
+
+# ---------------------------------------------------------------------------
+#  Backup and log files
+# ---------------------------------------------------------------------------
+*.bak
+*.log
